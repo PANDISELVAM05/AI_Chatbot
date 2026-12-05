@@ -1,0 +1,5 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "d:/AI_Chatbot/.vscode/excel-pq-symbols"
+    ]
+}

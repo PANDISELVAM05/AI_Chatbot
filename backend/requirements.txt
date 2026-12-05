@@ -1,0 +1,21 @@
+Password character	.env-ல் எழுத வேண்டியது
+@	%40
+:	%3A
+/	%2F
+#	%23
+%	%25
+
+
+fastapi
+sqlalchemy
+psycopg2-binary
+alembic
+
+# alembi migration
+alembic init alembic
+alembic revision --autogenerate -m "initial schema"
+alembic upgrade head
+
+
+# backend run commmad
+uvicorn app.main:app --reload                         
